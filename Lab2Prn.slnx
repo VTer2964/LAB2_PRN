@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Lab2Prn.Api/Lab2Prn.Api.csproj" />
+  <Project Path="Lab2Prn.Models/Lab2Prn.Models.csproj" />
+  <Project Path="Lab2Prn.Repositories/Lab2Prn.Repositories.csproj" />
+  <Project Path="Lab2Prn.Services/Lab2Prn.Services.csproj" />
+</Solution>
